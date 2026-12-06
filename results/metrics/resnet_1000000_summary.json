@@ -1,0 +1,9 @@
+{
+    "model": "resnet",
+    "dataset_size": 1000000,
+    "epochs": 8,
+    "seconds": 4947.491420699982,
+    "best_val_loss": 2.9060917225901286,
+    "cpu_threads": 6,
+    "checkpoint": "C:\\Users\\ASUS\\Mini_Alpha_Zero\\checkpoints\\resnet_1000000_best.pt"
+}

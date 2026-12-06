@@ -2,14 +2,14 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-from config import RESULTS_DIR
+from config import RESULTS_DIR, DATASET_SIZE
 
 metrics_dir = RESULTS_DIR / "metrics"
 plots_dir = RESULTS_DIR / "plots"
 plots_dir.mkdir(parents=True, exist_ok=True)
 
 histories = {
-    name: pd.read_csv(metrics_dir / f"{name}_100000_history.csv")
+    name: pd.read_csv(metrics_dir / f"{name}_{DATASET_SIZE}_history.csv")
     for name in ["mlp", "resnet"]
 }
 
@@ -40,12 +40,12 @@ for metric, title in metrics.items():
         ax.grid(alpha=0.3)
 
     fig.tight_layout()
-    fig.savefig(plots_dir / f"{metric}_100000.png", dpi=200)
+    fig.savefig(plots_dir / f"{metric}_{DATASET_SIZE}.png", dpi=200)
     plt.close(fig)
 
 # Model comparison
 comparison = pd.read_csv(
-    metrics_dir / "comparison_100000.csv"
+    metrics_dir / f"comparison_{DATASET_SIZE}.csv"
 )
 
 for metric in ["top1", "top5", "mae", "mse"]:
@@ -63,7 +63,7 @@ for metric in ["top1", "top5", "mae", "mse"]:
     plt.tight_layout()
 
     plt.savefig(
-        plots_dir / f"comparison_{metric}_100000.png",
+        plots_dir / f"comparison_{metric}_{DATASET_SIZE}.png",
         dpi=200
     )
 
