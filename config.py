@@ -12,7 +12,7 @@ RESULTS_DIR = BASE_DIR / "results"
 
 # Dataset
 DATASET_URL = "https://database.lichess.org/lichess_db_eval.jsonl.zst"
-DATASET_SIZE = 100_000
+DATASET_SIZE = 1_000_000
 
 RAW_DATASET_PATH = RAW_DIR / "chess_positions.csv"
 

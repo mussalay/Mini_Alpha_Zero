@@ -1,0 +1,9 @@
+{
+    "model": "mlp",
+    "dataset_size": 1000000,
+    "epochs": 20,
+    "seconds": 1919.2387678001542,
+    "best_val_loss": 3.645356411717733,
+    "cpu_threads": 6,
+    "checkpoint": "C:\\Users\\ASUS\\Mini_Alpha_Zero\\checkpoints\\mlp_1000000_best.pt"
+}
